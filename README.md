@@ -1,1 +1,1 @@
-# pr1-git-basics
+# pr1-git-basics## Run with: python src/main.py 
